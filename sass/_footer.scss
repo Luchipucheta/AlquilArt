@@ -1,0 +1,24 @@
+.footer{
+    background-color: $color-secundario;
+    color: $color-blanco;
+    text-align: center;
+    padding: 20px;
+
+    ul{
+        padding: 0;
+    }
+
+    li{
+        list-style: none;
+        margin: 5px 0;
+    }
+
+    a{
+        color: $color-blanco;
+        text-decoration: none;
+
+        &:hover{
+            color: $color-principal;
+        }
+    }
+}

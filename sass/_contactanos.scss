@@ -1,0 +1,14 @@
+.bloque-base{
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card{
+    @extend .bloque-base;
+
+    background-color: white;
+    margin: 15px 0;
+    border-top: 5px solid $color-principal;
+
+    @include sombra-card;
+}
